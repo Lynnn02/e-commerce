@@ -234,7 +234,7 @@ export default function ProductDetail() {
                     onClick={() => setShowBookingModal(true)}
                     className="btn-primary w-full text-lg mb-3 shadow-lg hover:shadow-xl"
                   >
-                    📞 BOOK NOW - HUBUNGI KAMI
+                    BOOK NOW
                   </button>
                   <p className="text-sm text-gray-text text-center mb-4">
                     Dapatkan sebut harga dan tempah sekarang
